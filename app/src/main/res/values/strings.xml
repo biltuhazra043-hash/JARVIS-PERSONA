@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Jarvis AI</string>
+    <string name="accessibility_service_description">Jarvis ko apps kholne, volume/brightness badalne, back/home dabane aur screen padhne ki permission deta hai taaki wo voice commands se tumhara phone control kar sake.</string>
+</resources>
